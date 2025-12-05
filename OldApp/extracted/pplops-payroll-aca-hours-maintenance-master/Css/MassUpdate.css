@@ -1,0 +1,84 @@
+﻿    
+.mupdbtns{
+    line-height: 1.3333333;
+    border-radius: 6px;
+    padding: 4px 10px !important;
+    width: 125px;
+    font-size: 16px !important;
+    text-align: center;
+    cursor:pointer; 
+    margin-right: 5px;     
+}
+.mupdbtns:focus,
+.mupdbtns:hover {
+  background-color: #31b0d5 !important;
+  border-color: #269abc !important;
+}
+.mupdbtns,.mupdbtns:active {
+    color: #fff !important;
+    background-color: #5bc0de !important;
+    border : 1px solid #1b6d85 !important
+}
+.floatright {
+    float:right;
+}
+.floatleft {
+    float:left;
+}
+.mupdbtndiv{
+    width: 98%;
+    margin: 1%;
+}
+.filterppspan{
+    font-size: 15px;
+    font-weight: bold;
+    width: 25%;
+    text-align: right;
+    margin-right: 10px;
+    font-family:Arial;
+}
+.filterdpncmpy,.filtertxtempno{
+    width: 250px;
+}
+.filtertxtempno{
+    height: 20px;
+}
+.filterdpncmpy{
+    height: 25px;
+}
+.filterspnincl{
+    margin-top: 13px;
+}
+.filterspninclrdo{
+    margin-top: 10px;
+}
+.displaynone {
+    display:none;
+}
+.displayblock {
+    display:block;
+}
+.ui-widget-overlay {
+    z-index:1000 !important; 
+    opacity: .7 !important;
+    background: #000 !important;
+}
+span.required {
+    color: red;    
+    font-size: 15px;
+    margin: 7px 0 0 5px;
+    float: right;
+}
+span.massupderror {
+    color: red;
+    width: 100%;
+    float: left;
+    text-align: center;
+    line-height: 29px;
+}
+.mancompdpn {
+    border:1px solid red;
+}
+.div100 {
+    width:100%;
+}
